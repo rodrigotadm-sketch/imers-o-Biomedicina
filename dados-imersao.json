@@ -1,0 +1,73 @@
+{
+  "site": {
+    "titulo": "Imersão Biomedicina",
+    "subtitulo": "Conheça de perto a experiência de estudar Biomedicina na UFPR",
+    "descricao": "A Imersão Biomedicina é uma visita guiada idealizada pelo Centro Acadêmico de Biomedicina (CABiom) para aproximar futuros estudantes da realidade acadêmica do curso de Biomedicina da Universidade Federal do Paraná (UFPR).",
+    "publico": "Estudantes do ensino médio e de cursinho interessados em conhecer melhor o curso de Biomedicina.",
+    "local": "Universidade Federal do Paraná — Curitiba/PR",
+    "organizacao": "Centro Acadêmico de Biomedicina (CABiom)",
+    "instagram": "@cabiomufpr",
+    "instagram_url": "https://www.instagram.com/cabiomufpr/"
+  },
+  "visitas": [
+    {
+      "icone": "🏛️",
+      "titulo": "Setor de Ciências Biológicas",
+      "texto": "Conheça o prédio, os espaços acadêmicos e parte da rotina universitária."
+    },
+    {
+      "icone": "🔬",
+      "titulo": "Laboratórios de pesquisa",
+      "texto": "Visitas a ambientes de Microbiologia, Genética, Bioquímica e Farmacologia."
+    },
+    {
+      "icone": "🎓",
+      "titulo": "Vida acadêmica",
+      "texto": "Anfiteatros de aulas teóricas, Biblioteca e Centro de Convivência do CABiom."
+    },
+    {
+      "icone": "🌿",
+      "titulo": "Vida no campus",
+      "texto": "Restaurante Universitário e outros espaços de convivência da Universidade."
+    }
+  ],
+  "edicoes": [
+    {
+      "id": "2026-1",
+      "nome": "I Imersão Biomedicina",
+      "ano": 2026,
+      "data": "26 de junho de 2026",
+      "status": "realizada",
+      "vagas": 15,
+      "modalidade": "Presencial",
+      "cidade": "Curitiba/PR",
+      "resumo": "A primeira edição proporcionou às participantes uma vivência do cotidiano universitário, com visitas a espaços acadêmicos, de convivência e a laboratórios de pesquisa.",
+      "edital": {
+        "rotulo": "Edital nº 01/2026 — I Imersão Biomedicina",
+        "url": "Edital-I-Imersao-Biomedicina.pdf"
+      },
+      "galeria": [
+        {
+          "src": "",
+          "alt": "Registro da I Imersão Biomedicina",
+          "legenda": "Adicione aqui uma fotografia da edição."
+        },
+        {
+          "src": "",
+          "alt": "Visita aos espaços da UFPR",
+          "legenda": "Adicione aqui uma fotografia da edição."
+        },
+        {
+          "src": "",
+          "alt": "Visita aos laboratórios",
+          "legenda": "Adicione aqui uma fotografia da edição."
+        },
+        {
+          "src": "",
+          "alt": "Participantes da Imersão",
+          "legenda": "Adicione aqui uma fotografia da edição."
+        }
+      ]
+    }
+  ]
+}
